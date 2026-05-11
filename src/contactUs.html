@@ -1,0 +1,407 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Bizkit Website</title>
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="w-full fixed top-0 z-50 bg-white backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-12 h-16">
+      
+      <!-- logo -->
+       <a href="./index.html"><img src="/public/images/logo.png" alt="" class="h-8"></a>
+       <!-- navLink -->
+       <nav id="mobileMenu" class="hidden lg:flex lg:pl-20 flex-col lg:flex-row gap-6 text-sm font-medium text-gray-700
+         absolute lg:static top-16 left-0 w-full lg:w-auto bg-white lg:bg-transparent
+         shadow lg:shadow-none p-5 lg:p-0">
+        <a href="#" class="text-black font-bold text-shadow">Dashboard</a>
+        <a href="#features-and-benefits" class="flex items-center gap-2">Features & Benefits 
+          <img src="/public/images/Vector.png" alt="" class="w-3"></a>
+        <a href="#templates" class="flex items-center gap-2">Templates 
+          <img src="/public/images/Vector.png" alt="" class="w-3"></a>
+        <a href="./blogs.html">Blogs</a>
+        <a href="./about.html">About us</a>
+       </nav>
+       <!-- button -->
+        <div class="flex items-center gap-3">
+          <button><img src="/public/images/Icon.jpg" alt="" class="w-5"></button>
+          <button class="hidden sm:block text-sm font-medium px-4 py-1.5 border border-gray-300 rounded-full hover:bg-gray-100 transition text-[#5956E9]">
+            Login
+          </button>
+          <button class="bg-red-500 text-white px-4 py-2 lg:px-6 lg:py-2.5 rounded-full text-sm font-semibold hover:bg-red-600 transition">
+           Try for Free
+          </button>
+           <button id="menuBtn" class="lg:hidden text-2xl ml-2"> <span>☰ </span></button>
+        </div>
+    </div>
+  </header>
+
+
+<main class="pt-16">
+        <section class="py-16">
+        <div class="max-w-7xl mx-auto" >
+          <div class="relative bg-[url('/public/images/bg-contact-sec.svg')] text-white bg-cover bg-no-repeat rounded-2xl pt-6 pb-64">
+              <h1 class="text-3xl md:text-4xl font-bold text-center mt-16">Get in Touch</h1>
+              <p class="flex items-center justify-center text-white gap-10 text-sm md:text-base my-6">
+                  <span class="flex items-center gap-2">
+                      <img src="/public/images/Mail.svg" alt="">
+                      contact@technologycal
+                  </span>
+                  <span class="flex items-center gap-2">
+                      <img src="/public/images/phone.svg" alt="">
+                      (011) 6543 8974 210
+                  </span>
+              </p>        
+        </div>     
+      </div>
+    </section>
+    <!-- box -->
+    <div class="max-w-5xl mx-auto px-4 relative -mt-96 z-2 py-16">
+                <div class="max-w-5xl mx-auto bg-white backdrop-blur-xl text-black rounded-3xl p-6 md:p-10 shadow-[0_20px_60px_-10px_rgba(27,22,255,0.35),0_30px_80px_-10px_rgba(219,20,241,0.35)]">
+                  
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    <div class="flex flex-col gap-2">
+                      <label for="fullname" class="font-medium">Full Name *</label>
+                      <input type="text" placeholder="komal verma" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="email" class="font-medium">Your email *</label>
+                      <input type="email" placeholder="example@yourmail.com"  class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="company" class="font-medium">Company *</label>
+                      <input type="text" placeholder="your company name here" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                   <div class="flex flex-col gap-2">
+                     <label for="subject" class="font-medium">Subject *</label>
+                     <input type="text" placeholder="How can we Help" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                   </div>  
+                  </div>
+                  <div class="pt-6 mb-14 flex flex-col gap-2">
+                      <label for="message" class="font-medium">Message *</label>
+                       <textarea name="message" id="message" rows="5" placeholder="Hello there,I would like to talk about how to..." class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 "></textarea>
+                  </div>
+                  <a href="" class="bg-[#5236FF] text-white py-4 px-8 rounded-4xl">Send Message </a>
+                </div>
+    </div>
+
+    <!-- section-2 -->
+
+    <section class="py-16">
+      <div class="max-w-5xl mx-auto">
+       <div class="text-center">
+         <h3 class="font-bold text-3xl text-[#2F2F2F]">We’re Global and Growing</h3>
+        <p class="text-base text-[#808080] my-4">Building an enterprise level site doesn't need nightmare or <br> cost your thousands. Felix is purpose built</p>
+       </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 my-8 ">
+          <div class="relative flex flex-col items-center bg-[#F6F6F6] rounded-2xl px-6 sm:px-10 lg:px-16 py-10 sm:py-14 gap-2 text-center w-full max-w-sm mx-auto">
+            <a href="" class="absolute text-white bg-[#FF0000] rounded-2xl px-4 py-1 left-4 top-4 text-xs sm:text-sm">Main Office</a>
+            <a href="" class="w-14 h-14 bg-[#FFDCE9] rounded-full flex items-center justify-center"><i class="fa-solid fa-location-dot text-[#DD7FA1] text-2xl"></i></a>
+            <p class="font-medium">Noida</p>
+            <p class="text-[#808080] text-sm md:text-base">55/123 Norman Street, Sydney NSW 20</p>
+          </div>
+          <div class="flex flex-col items-center bg-[#F6F6F6] rounded-2xl px-6 sm:px-10 lg:px-16 py-10 sm:py-14 gap-2 text-center w-full max-w-sm mx-auto">
+            <a href="" class="w-14 h-14 bg-[#B1DEFF] rounded-full flex items-center justify-center"><i class="fa-solid fa-location-dot text-[#3694D8] text-2xl"></i></a>
+            <p class="font-medium">Delhi</p>
+            <p class="text-[#808080] text-sm md:text-base">55/123 Norman Street, Sydney NSW 20</p>
+          </div>
+          <div class="flex flex-col items-center bg-[#F6F6F6] rounded-2xl px-6 sm:px-10 lg:px-16 py-10 sm:py-14 gap-2 text-center w-full max-w-sm mx-auto">
+            <a href="" class="w-14 h-14 bg-[#C5E8C4] rounded-full flex items-center justify-center"><i class="fa-solid fa-location-dot text-[#6EAB6C] text-2xl"></i></a>
+            <p class="font-medium">Bangalore</p>
+            <p class="text-[#808080] text-sm md:text-base">55/123 Norman Street, Sydney NSW 20</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section-3 -->
+
+    <section class="py-16">
+      <div class=" max-w-2xl mx-auto ">
+        <h3 class="text-center font-bold text-3xl text-[#2F2F2F]">Frequently Asked Questions</h3>
+
+        <!-- item-1 -->
+
+        <div class=" faq-item py-4 px-6 border border-[#DCDCDC] rounded-2xl mt-8">
+
+          <button class="faq-btn w-full flex items-center justify-between">
+            <span class="font-medium text-[#2F2F2F] text-lg">1. Where is my order? Quisque molestie</span>
+            <span class="circle inline-flex w-8 h-8 bg-[#DCDCDC] rounded-full"></span>
+          </button>
+
+          <div class="faq-content accordian-content hidden text-[#808080] px-4">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum been
+               the industry's standard dummy text ever since the 
+            </p>
+            <ul class="flex flex-col gap-3 my-6">
+              <li class="flex gap-4" > 
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Listen to what they say about you</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Randomised words which.</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Internet tend to repeat predefined chunks</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Automate multiple scenarios </span>
+              </li>
+            </ul>
+            <p class="text-base font-medium text-[#2F2F2F]">Do you currently have vacancies?</p>
+            <p class="my-2">When an unknown printegalley of type and scrambled it to make a type specimen book. It has survived not 
+              only five cedfgfnturies, but alsjkjo the leap into electronic typesetting.
+            </p>
+          </div>
+        </div> 
+
+        <div class=" faq-item py-4 px-6 border border-[#DCDCDC] rounded-2xl mt-8">
+
+          <button class="faq-btn w-full flex items-center justify-between">
+            <span class="font-medium text-[#2F2F2F] text-lg">2. How can I return an item purchased online?</span>
+            <span class="circle inline-flex w-8 h-8 bg-[#DCDCDC] rounded-full"></span>
+          </button>
+
+          <div class="faq-content accordian-content hidden text-[#808080] px-4">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum been
+               the industry's standard dummy text ever since the 
+            </p>
+            <ul class="flex flex-col gap-3 my-6">
+              <li class="flex gap-4" > 
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Listen to what they say about you</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Randomised words which.</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Internet tend to repeat predefined chunks</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Automate multiple scenarios </span>
+              </li>
+            </ul>
+            <p class="text-base font-medium text-[#2F2F2F]">Do you currently have vacancies?</p>
+            <p class="my-2">When an unknown printegalley of type and scrambled it to make a type specimen book. It has survived not 
+              only five cedfgfnturies, but alsjkjo the leap into electronic typesetting.
+            </p>
+          </div>
+        </div> 
+        <!-- item-2 -->
+        <div class=" faq-item py-4 px-6 border border-[#DCDCDC] rounded-2xl mt-8">
+
+          <button class="faq-btn w-full flex items-center justify-between">
+            <span class="font-medium text-[#2F2F2F] text-lg">3. Can I cancel or change my order?</span>
+            <span class="circle inline-flex w-8 h-8 bg-[#DCDCDC] rounded-full"></span>
+          </button>
+
+          <div class="faq-content accordian-content hidden text-[#808080] px-4">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum been
+               the industry's standard dummy text ever since the 
+            </p>
+            <ul class="flex flex-col gap-3 my-6">
+              <li class="flex gap-4" > 
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Listen to what they say about you</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Randomised words which.</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Internet tend to repeat predefined chunks</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Automate multiple scenarios </span>
+              </li>
+            </ul>
+            <p class="text-base font-medium text-[#2F2F2F]">Do you currently have vacancies?</p>
+            <p class="my-2">When an unknown printegalley of type and scrambled it to make a type specimen book. It has survived not 
+              only five cedfgfnturies, but alsjkjo the leap into electronic typesetting.
+            </p>
+          </div>
+        </div> 
+        <!-- item-3 -->
+        <div class=" faq-item py-4 px-6 border border-[#DCDCDC] rounded-2xl mt-8">
+
+          <button class="faq-btn w-full flex items-center justify-between">
+            <span class="font-medium text-[#2F2F2F] text-lg">3. Can I cancel or change my order?</span>
+            <span class="circle inline-flex w-8 h-8 bg-[#DCDCDC] rounded-full"></span>
+          </button>
+
+          <div class="faq-content accordian-content hidden text-[#808080] px-4">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum been
+               the industry's standard dummy text ever since the 
+            </p>
+            <ul class="flex flex-col gap-3 my-6">
+              <li class="flex gap-4" > 
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Listen to what they say about you</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Randomised words which.</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Internet tend to repeat predefined chunks</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Automate multiple scenarios </span>
+              </li>
+            </ul>
+            <p class="text-base font-medium text-[#2F2F2F]">Do you currently have vacancies?</p>
+            <p class="my-2">When an unknown printegalley of type and scrambled it to make a type specimen book. It has survived not 
+              only five cedfgfnturies, but alsjkjo the leap into electronic typesetting.
+            </p>
+          </div>
+        </div> 
+        <!-- item-4 -->
+        <div class=" faq-item py-4 px-6 border border-[#DCDCDC] rounded-2xl mt-8">
+
+          <button class="faq-btn w-full flex items-center justify-between">
+            <span class="font-medium text-[#2F2F2F] text-lg">4. I have a promotional or discount code?</span>
+            <span class="circle inline-flex w-8 h-8 bg-[#DCDCDC] rounded-full"></span>
+          </button>
+
+          <div class="faq-content accordian-content hidden text-[#808080] px-4">
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum been
+               the industry's standard dummy text ever since the 
+            </p>
+            <ul class="flex flex-col gap-3 my-6">
+              <li class="flex gap-4" > 
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Listen to what they say about you</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Randomised words which.</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Internet tend to repeat predefined chunks</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="w-6 h-6 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-check text-[#5956E9] text-xs"></i>
+                </span>
+                <span>Automate multiple scenarios </span>
+              </li>
+            </ul>
+            <p class="text-base font-medium text-[#2F2F2F]">Do you currently have vacancies?</p>
+            <p class="my-2">When an unknown printegalley of type and scrambled it to make a type specimen book. It has survived not 
+              only five cedfgfnturies, but alsjkjo the leap into electronic typesetting.
+            </p>
+          </div>
+        </div> 
+
+        
+      </div>
+    </section>
+
+
+
+
+    <!-- <section class="py-16">
+  <div class="relative max-w-7xl mx-auto px-4 lg:px-20 bg-[url(/public/images/bg-sec-12-img.png)] bg-cover bg-center rounded-3xl">  
+    <div class="grid  grid-cols-1 xl:grid-cols-2 gap-10 items-center mx-auto ">
+      <div class="text-white py-32">
+        <h3 class="text-3xl font-bold">Subscribe our Newsletter.</h3>
+        <p class="py-2">Felix can help bring your dream website to life with ease.</p>
+        <div class="bg-white inline-flex pl-6 pr-2 py-2 rounded-4xl shadow-lg my-6">
+          <input type="text" placeholder="Enter your Email" class="border border-none outline-0 text-black placeholder:text-[#2F2F2F]">
+          <button class="px-6 py-2 rounded-4xl bg-[#2F2F2F]">Start</button>
+        </div>
+        <ul class=" flex flex-col xl:flex-row  pt-6 gap-4 xl:gap-6">
+          <li class="flex items-center gap-2 ">
+            <img src="/public/images/icon-se-12.svg" alt="">
+            <span>Free 7-day trial</span>
+          </li>
+          <li class="flex items-center gap-2 ">
+            <img src="/public/images/icon-se-12.svg" alt="">
+            <span>No credit card required</span>
+          </li>
+          <li class="flex items-center gap-2 ">
+            <img src="/public/images/icon-se-12.svg" alt="">
+            <span>Cancel anytime</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+ </section> -->
+
+ <!-- img -->
+
+  <!-- <div class="relative hidden lg:block">
+        <img src="/public/images/sect-12-img.png" alt="" class="absolute right-4 -bottom-10 max-w-xl">
+  </div>
+      -->
+    
+    
+</main>
+</body>
+</html>
+
+
+
+

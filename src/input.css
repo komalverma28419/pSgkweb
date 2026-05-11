@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+.text-shadow {
+  text-shadow: 0 2px 6px rgba(89,86,233,0.3);
+}
+
+/* input.css ya style.css */
+.active-faq .circle {
+  @apply bg-[#5236FF] ;
+}
+  .active-faq{
+    @apply bg-[#F6F6F6] border-0
+  }
+
+.active-faq .faq-content {
+  display: block;
+}

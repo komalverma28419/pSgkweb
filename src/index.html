@@ -1,0 +1,757 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>pSgKweb</title>
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <script src="script.js"defer></script>
+</head>
+<body>
+  <header class="w-full fixed top-0 z-50 bg-white backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-12 h-16">
+      
+      <!-- logo -->
+       <!-- <div>
+        <img src="/public/images/logo.png" alt="" class="h-8">
+       </div> -->
+       <a href="./index.html"><img src="/public/images/logo.png" alt="" class="h-8"></a>
+       <!-- navLink -->
+       <nav id="mobileMenu" class="hidden lg:flex lg:pl-20 flex-col lg:flex-row gap-6 text-sm font-medium text-gray-700
+         absolute lg:static top-16 left-0 w-full lg:w-auto bg-white lg:bg-transparent
+         shadow lg:shadow-none p-5 lg:p-0">
+        <a href="#" class="text-black font-bold text-shadow">Dashboard</a>
+        <a href="#features-and-benefits" class="flex items-center gap-2">Features & Benefits 
+          <img src="/public/images/Vector.png" alt="" class="w-3"></a>
+        <a href="#templates" class="flex items-center gap-2">Templates 
+          <img src="/public/images/Vector.png" alt="" class="w-3"></a>
+        <a href="./blogs.html">Blogs</a>
+        <a href="./about.html">About us</a>
+       </nav>
+       <!-- button -->
+        <div class="flex items-center gap-3">
+          <button><img src="/public/images/Icon.jpg" alt="" class="w-5"></button>
+          <button class="hidden sm:block text-sm font-medium px-4 py-1.5 border border-gray-300 rounded-full hover:bg-gray-100 transition text-[#5956E9]">
+            Login
+          </button>
+          <button class="bg-red-500 text-white px-4 py-2 lg:px-6 lg:py-2.5 rounded-full text-sm font-semibold hover:bg-red-600 transition">
+           Try for Free
+          </button>
+           <button id="menuBtn" class="lg:hidden text-2xl ml-2"> <span>☰ </span></button>
+        </div>
+    </div>
+  </header>
+
+  <!-- hero-section -->
+
+<section class="pt-24  bg-[url('/public/images/hero-img.png')] bg-cover bg-center text-white min-h-screen relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 text-center py-16">
+    <h1 class="text-2xl lg:text-4xl font-bold leading-tight mx-auto">
+      20,000+ Templates You Need to Plan, Start, <br>
+       Manage & Grow Your Business, in One Place.
+    </h1>
+    <p class="mt-4 text-sm sm:text-base text-gray-200 max-w-xl mx-auto">
+      Full Customisable business documents compatible with all formats
+    </p>
+    <div class=" mt-6 flex justify-center">
+      <button class=" flex gap-2 bg-white text-gray-900 px-6 py-3 rounded-full font-medium shadow-md hover:bg-gray-100 transition">
+      Get Started Free 
+      <img src="/public/images/btn-arrow.png" alt="">
+      </button>
+    </div>
+  </div>
+</section>
+<!----------------------------- box---------------------- -->
+
+<div class="max-w-5xl mx-auto px-4 relative -mt-52 z-2">
+    <div class="bg-white rounded-2xl shadow-[0_80px_160px_-60px_rgba(50,50,100,0.17)] p-6">
+        <div class="text-center mb-6">
+            <h2 class="text-[#828282] text-sm mb-3">Full Customisable business documents compatible with</h2>
+            <div class="flex items-center justify-center">
+               <div class="flex-1 h-0.5 bg-gray-300"></div>
+               <img src="/public/images/hero-list.png" alt="">
+               <div class="flex-1 h-0.5 bg-gray-300"></div>
+            </div>
+
+        </div>
+
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+         <div>
+            <h3 class="mb-3 text-lg text-[#333333]">
+               <span class="font-bold">20,000+</span> HR TemplatesTo Save Time & Efforts content reaches the right people. Built-in features such as.
+            </h3>
+
+        <ul class="space-y-2 text-[#333333] pl-8">
+          <li class="grid lg:grid-cols-2 gap-3 lg:gap-4">
+            <div class="flex gap-3 ">
+            <span><img src="/public/images/list-icon.png" alt=""></span>
+            Employee Policies
+          </div>
+           <div class="flex gap-3">
+            <span><img src="/public/images/list-icon.png" alt=""></span>
+            Job Descriptions
+          </div>
+          </li>
+          <li class="flex gap-3">
+            <span><img src="/public/images/list-icon.png" alt=""></span>
+            Statutory
+          </li>
+          <li class="flex gap-3">
+            <span><img src="/public/images/list-icon.png" alt=""></span>
+            HR Forms
+          </li>
+          <li class="flex gap-3">
+            <span><img src="/public/images/list-icon.png" alt=""></span>
+             Employee Compensation
+            </li>
+        </ul>
+        <div class="pl-8 text-center md:text-start">
+          <button class="mt-4 bg-[#FF0000] font-medium px-4 py-2 rounded-full ">
+          BUY NOW FOR $4.99
+          </button>
+        </div>
+        </div>
+        <div class="flex justify-center md:justify-end">
+            <img src="/public/images/hero-system.png" alt="">
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- section-2 -->
+
+<section class="text-center">
+<div class="py-10 px-4 ">
+      <p class="font-bold mb-6">
+        Used by 1000+ organizations across the world
+      </p>
+      <img src="/public/images/sec-2-logos.png" class="mx-auto max-w-2xl lg:max-w-3xl w-full" />
+</div>
+</section>
+
+<!-- section-3 -->
+  
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+    <!-- LEFT SIDE -->
+     <div class="text-center lg:text-left">
+      <h2 class="font-bold text-3xl md:text-4xl">
+        Why buy the <br class="hidden lg:block"> Psgkweb Toolkit?
+      </h2>
+      <p class="text-[#828282] py-3">
+        Building an enterprise level site doesn't need nightmare or cost your thousands.
+      </p>
+      <ul class="space-y-3">
+        <li class="flex gap-3 items-start">
+          <img src="/public/images/Vector-sec-3.svg">
+          10 Lac HR templates created
+        </li>
+        <li class="flex gap-3 items-start">
+          <img src="/public/images/Vector-sec-3.svg">
+          1,00,000+ Hours Saved
+        </li>
+        <li class="flex gap-3 items-start">
+          <img src="/public/images/Vector-sec-3.svg">
+          ₹5 Crore+ HR Cost Saved
+        </li>
+        <li class="flex gap-3 items-start">
+          <img src="/public/images/Vector-sec-3.svg">
+          Applicable for 23 different Industries
+        </li>
+        <li class="flex gap-3 items-start">
+          <img src="/public/images/Vector-sec-3.svg">
+          Compatible with Microsoft Word, Excel, and Google Docs
+        </li>
+      </ul>
+      <a href="#payment" class="bg-[#5236FF] inline-block text-white mt-6 px-8 py-3 rounded-full hover:bg-red-500">
+        Get Started
+      </a>
+    </div>
+    <!-- RIGHT SIDE -->
+    <div class="relative">
+      <img src="/public/images/Background-sec-3.png" class="w-full rounded-xl">
+      <!-- CARD -->
+      <div class="mt-[-150px] md:mt-[-180px] relative z-10 px-8">
+        <div class="bg-white rounded-2xl shadow-xl p-5 md:p-8">
+          <div class="flex justify-between items-center mb-6">
+            <h3 class="font-bold text-base md:text-lg">
+              INDIA’S 1ST HR TOOLKIT
+            </h3>
+            <button class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">
+              Buy Now
+            </button>
+          </div>
+          <!-- GRID BOXES -->
+          <div class="grid grid-cols-2 gap-4">
+            <div class="border border-gray-300 rounded-xl px-4 py-2 text-sm text-gray-700 ">
+              <div class="w-8 h-8 flex items-center justify-center rounded-full bg-red-200 my-2">
+                <img src="/public/images/Vector-box-sec-3.svg" class="w-6 h-6 mr-3 -mt-3">
+              </div>
+              <p class="font-semibold">Up to date documents as per the latest statutory law</p>
+            </div>
+            <div class="border border-gray-300 rounded-xl px-4 py-2 text-sm text-gray-700">
+              <div class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-100 my-2">
+                <img src="/public/images/Vector-box-sec-3.svg" class="w-6 h-6 mr-3 -mt-3">
+              </div>
+              <p class="font-semibold"> 24×7 customer support over chat & calls during daytime</p>
+            </div>
+            <div class="border border-gray-300 rounded-xl px-4 py-2 text-sm text-gray-700">
+              <div class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-100 my-2">
+                <img src="/public/images/Vector-box-sec-3.svg" class="w-6 h-6 mr-3 -mt-3">
+              </div>
+              <p class="font-semibold"> 24×7 customer support over chat & calls during daytime</p>
+            </div>
+            <div class="border border-gray-300 rounded-xl px-4 py-2 text-sm text-gray-700 ">
+              <div class="w-8 h-8 flex items-center justify-center rounded-full bg-red-50 my-2">
+                <img src="/public/images/Vector-box-sec-3.svg" class="w-6 h-6 mr-3 -mt-3">
+              </div>
+              <p class="font-semibold">FREE HR Consultation with Gold Plan</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- section-4 -->
+
+<section class="py-16">
+ <div class="max-w-7xl mx-auto px-4 lg:px-20 grid grid-cols-1 gap-12 items-start">
+    <h3 class="font-bold text-xl sm:text-2xl lg:text-3xl text-center px-4">Top Quality Document Templates for Every Step of <br>Your Business.</h3>
+    <div class="flex flex-wrap justify-between  items-end gap-3">
+      <button class="px-4 sm:px-6 py-2 sm:py-3 bg-[#5236FF] text-white rounded-lg sm:rounded-xl text-sm sm:text-base">Human Resource</button>
+      <button class="px-4 sm:px-6 py-2 sm:py-3 bg-[#f3f3f3] rounded-lg sm:rounded-xl text-sm sm:text-base">Finance & Accounting</button>
+      <button class="px-4 sm:px-6 py-2 sm:py-3 bg-[#f3f3f3] rounded-lg sm:rounded-xl text-sm sm:text-base">Sales & Marketing</button>
+      <button class="px-4 sm:px-6 py-2 sm:py-3 bg-[#f3f3f3] rounded-lg sm:rounded-xl text-sm sm:text-base">Production & Operation</button>
+      <button class="px-4 sm:px-6 py-2 sm:py-3 bg-[#f3f3f3] rounded-lg sm:rounded-xl text-sm sm:text-base ">Legal Arguments</button>
+      <button><img src="/public/images/sec-4-icon.svg" alt="" class="w-10 h-10"></button>
+    </div>
+
+    <!-- bottom -->
+     <div class="grid grid-cols-1 md:grid-cols-[1.5fr_2fr] gap-10 items-start">
+      <div class="flex items-start">
+        <img src="/public/images/sec-4-img.svg" alt=""  >
+      </div>
+      <div class="grid grid-cols-2 gap-6 md:gap-8 w-full">
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-5">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        <button class="flex items-center justify-between p-2.5 shadow-sm  hover:shadow-md border border-[#E0E0E0] rounded-lg">
+          <div class="flex items-center gap-2">
+            <img src="/public/images/sec-4-iconlist.svg" alt="" class="w-8 h-8">
+            <span class="text-sm">Sales & Marketing</span>
+          </div>
+          <span><img src="/public/images/Vector-sec-4.svg" alt="" class="w-4 h-4"></span>
+        </button>
+        
+      </div>
+     </div>
+ </div>
+</section>
+
+
+<!-- section-5 -->
+
+  <section class="py-16" id="payment">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20 grid grid-cols-1 md:grid-cols-3  gap-10 items-start">
+    <div class="border border-[#DCDCDC] w-full max-w-md mx-auto rounded-3xl transition-all duration-300 ease-out hover:-translate-y-8 hover:shadow-2xl ">
+      <div class=" flex items-center justify-between p-6">
+        <span class="font-bold">BASIC</span>
+        <button class="bg-[#2F2F2F] text-white px-5 py-2 rounded-3xl">Save 20%</button>
+      </div>
+      <hr class="text-[#DCDCDC]">
+      <div class="flex items-center justify-between p-6">
+         <p class="font-bold "><span class="font-normal text-3xl">₹</span><span class="text-3xl">7.99</span>/m</p>
+         <p class="text-[#808080]">₹190 <span class=" inline md:block lg:inline">billed</span> annually</p>
+      </div>
+      <hr class="text-[#DCDCDC]">
+       <ul class="p-6 flex flex-col gap-3">
+          <li class="flex gap-4" > <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>3 Social Set </li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Phone Support</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>150 posts per social</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Planning & publishing</li>
+          <li class="flex gap-4 "> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Advanced Analytics</li>
+          <li class="flex gap-4 text-[#808080] "> <span><i class="fa-solid fa-check"></i></span>1,000 Posts/mo across</li>
+          <li class="flex gap-4 text-[#808080] "> <span><i class="fa-solid fa-check"></i></span>Instagram, Pinterest & Facebook</li>
+          <li class="flex gap-4 text-[#808080] "> <span><i class="fa-solid fa-check"></i></span>Unlimited Post Designs</li>
+        </ul>
+        <div class="p-6 text-center" >
+          <a href="" class="  block w-full border border-[#DCDCDC] rounded-4xl py-4 font-semibold hover:bg-[#5236FF] hover:text-white">Get Started</a>
+        </div>
+    </div>
+
+    <div class="border border-[#DCDCDC] rounded-3xl w-full max-w-md mx-auto text-white cursor-pointer bg-[#5236FF] transition-all duration-300 ease-out
+       hover:-translate-y-8 hover:shadow-2xl">
+      <div class="flex items-center justify-between p-6">
+        <span class="font-bold">STANDARD</span>
+        <button class="bg-red-600 text-white px-5 py-2 rounded-3xl font-medium">Popular</button>
+      </div>
+      <hr class="text-[#DCDCDC]">
+      <div class="flex items-center justify-between p-6">
+         <p class="font-bold "><span class="font-normal text-3xl">₹</span><span class="text-3xl">14.99</span>/m</p>
+         <p>₹190 <span class=" inline md:block lg:inline">billed</span> annually</p>
+      </div>
+      <hr class="text-[#DCDCDC]">
+       <ul class="p-6 flex flex-col gap-3">
+          <li class="flex gap-4" > <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>3 Social Set </li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Phone Support</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>150 posts per social</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Planning & publishing</li>
+          <li class="flex gap-4 "> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Advanced Analytics</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check"></i></span>1,000 Posts/mo across</li>
+          <li class="flex gap-4 "> <span><i class="fa-solid fa-check"></i></span>Instagram, Pinterest & Facebook</li>
+          <li class="flex gap-4 "> <span><i class="fa-solid fa-check"></i></span>Unlimited Post Designs</li>
+        </ul>
+        <div class="p-6 text-center" >
+          <a href="" class="bg-white text-black block w-full border border-[#DCDCDC] rounded-4xl py-4 font-semibold hover:bg-[#5236FF] hover:text-white">Get Started</a>
+        </div>
+    </div>
+
+    <div class="border border-[#DCDCDC] rounded-3xl  w-full max-w-md mx-auto transition-all duration-300 ease-out hover:-translate-y-8 hover:shadow-2xl">
+      <div class="flex items-center justify-between p-6">
+        <span class="font-bold">SUPREME</span>
+        <button class="bg-[#2F2F2F] text-white px-5 py-2 rounded-3xl">Save 30%</button>
+      </div>
+      <hr class="text-[#DCDCDC]">
+      <div class="flex items-center justify-between p-6">
+         <p class="font-bold "><span class="font-normal text-3xl">₹</span><span class="text-3xl">19.99</span>/m</p>
+         <p class="text-[#808080]">₹190 <span class=" inline md:block lg:inline">billed</span> annually</p>
+      </div>
+      <hr class="text-[#DCDCDC]">
+       <ul class="p-6 flex flex-col gap-3">
+          <li class="flex gap-4" > <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>3 Social Set </li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Phone Support</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>150 posts per social</li>
+          <li class="flex gap-4"> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Planning & publishing</li>
+          <li class="flex gap-4 "> <span><i class="fa-solid fa-check text-[#31C65B]"></i></span>Advanced Analytics</li>
+          <li class="flex gap-4 text-[#808080] "> <span><i class="fa-solid fa-check"></i></span>1,000 Posts/mo across</li>
+          <li class="flex gap-4 text-[#808080] "> <span><i class="fa-solid fa-check"></i></span>Instagram, Pinterest & Facebook</li>
+          <li class="flex gap-4 text-[#808080] "> <span><i class="fa-solid fa-check"></i></span>Unlimited Post Designs</li>
+        </ul>
+        <div class="p-6 text-center" >
+          <a href="" class="  block w-full border border-[#DCDCDC] rounded-4xl py-4 font-semibold hover:bg-[#5236FF] hover:text-white">Get Started</a>
+        </div>
+    </div>
+         
+   
+  </div>
+</section>
+
+
+<!-- section-6 -->
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20 relative overflow-hidden">
+    <div class="bg-[#F6F6F6] rounded-3xl px-12 py-20">
+      <h3 class="text-3xl font-bold text-center pb-10">Testimonials</h3>
+
+      <div class="flex items-center justify-between gap-6">
+      <div class="w-12 h-12 rounded-full bg-[#5956E9] flex items-center justify-center flex-shrink-0">
+        <i class="fa-solid fa-angle-left text-white"></i>
+      </div>
+      <div class="relative flex flex-col items-center text-center max-w-2xl mx-auto">
+        <!-- <img src="/public/images/sec-6-img.svg" alt=""> -->
+        <img src="../public/images/Group 1000004741.png" alt="">
+
+        <!-- <div class="w-10 h-10 bg-[#5956E9] rounded-full flex items-center justify-center absolute top-[34%] left-[38%] md:top-[38%] md:left-[41%] transform -translate-x-1/2 -translate-y-1/2">
+          <i class="fa-solid fa-quote-left text-white"></i>
+        </div> -->
+        <div class="p-6">
+          <p><span class="font-bold text-lg">Prabhash Mishra,</span> Lead Design</p>
+          <span class="">
+            <i class="fa-solid fa-star text-[#FFA722]"></i>
+            <i class="fa-solid fa-star text-[#FFA722]"></i>
+            <i class="fa-solid fa-star text-[#FFA722]"></i>
+            <i class="fa-solid fa-star text-[#FFA722]"></i>
+            <i class="fa-solid fa-star-half-stroke text-[#FFA722]"></i>
+          </span>
+        </div>
+        <p class="items-center">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+           the industry's standard dummy text ever since the when an unknown printer took a galley of type
+            and scrambled it to make a type specimen book.
+        </p>
+      </div>
+      <div  class="w-12 h-12 rounded-full bg-white flex items-center justify-center flex-shrink-0">
+        <i class="fa-solid fa-angle-right"></i>
+      </div>
+      </div>
+
+   
+    </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- section-7 -->
+
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20 grid grid-cols-1 md:grid-cols-[1.05fr_2fr] gap-8 items-stretch">
+    <div class="bg-[url('/public/images/Bg-sec-7.svg')] bg-no-repeat bg-cover text-white  rounded-3xl px-10 py-20" >
+      <h3 class="text-4xl font-semibold">Our Working <br> Process - How <br> We Work For Our Customers</h3>
+      <p class="py-6 text-neutral-50">We currently support Facebook, Instagram, LinkedIn and Twitter. More to come.</p>
+      <button class="text-black bg-white px-10 py-4 rounded-4xl">Get Started</button>
+    </div>
+    <div class="grid grid-cols-2">
+      <div class="p-8">
+        <p class="font-extrabold text-4xl text-[#2F2F2F] p-2">01</p>
+        <h4 class="font-medium text-xl pb-1.5 text-[#2F2F2F]">Create your free <br> account</h4>
+        <p class="text-[#808080]">Building ddfgan enterprisedoesn't need nightmare or cost your thousands. Felix is purpose built.</p>
+      </div>
+      <div class="p-8">
+        <p class="font-extrabold text-4xl text-[#5956E9] pb-2">02</p>
+        <h4 class="font-medium text-xl pb-1.5 text-[#2F2F2F]">Connect your <br>channels</h4>
+        <p class="text-[#808080]">Building ddfgan enterprisedoesn't need nightmare or cost your thousands. Felix is purpose built.</p>
+      </div>
+      <div class="p-8">
+        <p class="font-extrabold text-4xl text-[#2F2F2F] pb-2">03</p>
+        <h4 class="font-medium text-xl pb-1.5 text-[#2F2F2F]">Schedule your <br>posts</h4>
+        <p class="text-[#808080]">Building ddfgan enterprisedoesn't need nightmare or cost your thousands. Felix is purpose built.</p>
+      </div>
+      <div class="p-8">
+        <p class="font-extrabold text-4xl text-[#2F2F2F] pb-2">04</p>
+        <h4 class="font-medium text-xl pb-1.5 text-[#2F2F2F]">Publish & get your <br> planning on point</h4>
+        <p class="text-[#808080]">Building ddfgan enterprisedoesn't need nightmare or cost your thousands. Felix is purpose built.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- section-8 -->
+
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20">
+    <h3 class="text-center text-3xl font-bold pb-6">Our Values</h3>
+   <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+     <div class="flex flex-col items-center text-center cursor-pointer hover:border border-[#DCDCDC] rounded-2xl hover:shadow-md ease-in-out  px-8 py-12">
+      <img src="/public/images/Icon-sec-8-1.svg" alt="">
+      <p class="py-3 font-medium">Innovation</p>
+      <p class="text-[#808080]">Building an enterprisedoesn't need nightmare or cost your thousands Felix is purpose built.</p>
+    </div>
+    <div class="flex flex-col items-center text-center px-8 py-12 cursor-pointer hover:border border-[#DCDCDC] rounded-2xl hover:shadow-md ease-in-out">
+      <img src="/public/images/Icon-sec-8-2.svg" alt="">
+      <p class="py-3 font-medium">Growth</p>
+      <p class="text-[#808080]">Building an enterprisedoesn't need nightmare or cost your thousands Felix is purpose built.</p>
+    </div>
+    <div class="flex flex-col items-center text-center px-8 py-12 cursor-pointer hover:border border-[#DCDCDC] rounded-2xl hover:shadow-md ease-in-out">
+      <img src="/public/images/Icon-sec-8-3.svg" alt="">
+      <p class="py-3 font-medium">Ownership</p>
+      <p class="text-[#808080]">Building an enterprisedoesn't need nightmare or cost your thousands Felix is purpose built.</p>
+    </div>
+    <div class="flex flex-col items-center text-center px-8 py-12 cursor-pointer hover:border border-[#DCDCDC] rounded-2xl hover:shadow-md ease-in-out">
+      <img src="/public/images/Icon-sec-8-4.svg" alt="">
+      <p class="py-3 font-medium">Team Work</p>
+      <p class="text-[#808080]">Building an enterprisedoesn't need nightmare or cost your thousands Felix is purpose built.</p>
+    </div>
+    <div class="flex flex-col items-center text-center px-8 py-12 cursor-pointer hover:border border-[#DCDCDC] rounded-2xl hover:shadow-md ease-in-out">
+      <img src="/public/images/Icon-sec-8-5.svg" alt="">
+      <p class="py-3 font-medium">Commitment</p>
+      <p class="text-[#808080]">Building an enterprisedoesn't need nightmare or cost your thousands Felix is purpose built.</p>
+    </div>
+    <div class="flex flex-col items-center text-center px-8 py-12 cursor-pointer hover:border border-[#DCDCDC] rounded-2xl hover:shadow-md ease-in-out">
+      <img src="/public/images/Icon-sec-8-6.svg" alt="">
+      <p class="py-3 font-medium">Positivity</p>
+      <p class="text-[#808080]">Building an enterprisedoesn't need nightmare or cost your thousands Felix is purpose built.</p>
+    </div>
+   </div>
+  </div>
+</section>
+
+<!-- section-9 -->
+ <section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20">
+    <div class="flex flex-col items-center text-center md:flex-row md:justify-between md:text-left w-full">
+      <div class="max-w-lg">
+        <h3 class="font-bold text-3xl pb-6">Latest News and Articles</h3>
+        <p class="text-[#808080] pb-4">We currently support Facebook, Instagram, LinkedIn and Twitter. More to come. Felix is 
+        purpose built for ease of use and complete flexability.
+        </p>
+      </div>
+      <button class="border border-[#DCDCDC] px-10 py-4 rounded-4xl font-medium">See More News</button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 my-6 ">
+
+        <div class="w-full max-w-md mx-auto">
+          <div class="relative">
+            <img src="/public/images/Image-sec-9-1.png" alt="" >
+            <div class="flex gap-4 absolute top-[80%] md:max-lg:top-[78%] pl-4">
+              <button class="px-6 py-2 md:max-lg:px-3 md:max-lg:py-1.5 bg-white rounded-3xl">Analyze</button>
+              <button class="px-6 py-2 md:max-lg:px-3 md:max-lg:py-1.5 bg-white rounded-3xl">Marketing</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-[#808080] py-4">
+            <p>December 05, 2021</p>
+            <p>3 min read</p>
+          </div>
+          <hr class="text-[#DCDCDC]">
+          <p class="text-2xl font-medium text-[#2F2F2F] py-4">Detailed insights for your <br> social media</p>
+          <p class="text-[#808080] pb-4">Lorem Ipsum is simply dummy text the printing and typesetting industry. Lorem Ipsum has been the standard dummy.</p>
+          <a href="">View More</a>
+
+        </div>
+      
+      <div class="w-full max-w-md mx-auto">
+        <div class="relative">
+          <img src="/public/images/Image-sec-9-2.png" alt="">
+          <div class="absolute top-[80%] md:max-lg:top-[78%] pl-4">
+            <button class="px-6 py-2 md:max-lg:px-3 md:max-lg:py-1.5 bg-white rounded-3xl">Analyze</button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between text-[#808080] py-4">
+            <p>December 05, 2021</p>
+            <p>3 min read</p>
+        </div>
+          <hr class="text-[#DCDCDC]">
+          <p class="text-2xl font-medium text-[#2F2F2F] py-4">New Device Invention for <br> Digital Platform</p>
+          <p class="text-[#808080] pb-4">Lorem Ipsum is simply dummy text the printing and typesetting industry. Lorem Ipsum has been the standard dummy.</p>
+          <a href="">View More</a>
+      </div>
+
+      <div class="w-full max-w-md mx-auto">
+        <div class="relative">
+          <img src="/public/images/Image-sec-9-3.png" alt="">
+          <div class="flex gap-4 absolute top-[80%] md:max-lg:top-[78%] pl-4">
+            <button class="px-6 py-2 md:max-lg:px-3 md:max-lg:py-1.5 bg-white rounded-3xl">Analyze</button>
+            <button class="px-6 py-2 md:max-lg:px-3 md:max-lg:py-1.5 bg-white rounded-3xl">Marketing</button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between text-[#808080] py-4">
+            <p>December 05, 2021</p>
+            <p>3 min read</p>
+          </div>
+          <hr class="text-[#DCDCDC]">
+          <p class="text-2xl font-medium text-[#2F2F2F] py-4">Business Strategy Make <br> His Goal Acheive</p>
+          <p class="text-[#808080] pb-4">Lorem Ipsum is simply dummy text the printing and typesetting industry. Lorem Ipsum has been the standard dummy.</p>
+          <a href="">View More</a>
+      </div>
+    </div>
+  </div>
+ </section>
+
+ <!-- section-10 -->
+
+ <section class="bg-[#5236FF] py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20">
+    <div class="flex md:flex-row flex-col gap-8 md:gap-0 items-center justify-between text-white pt-10">
+      <p class="font-bold text-3xl">Yet preference connection unpleasant <br> yet melancholy but end appearance</p>
+      <button class="bg-[#FF0000] px-6 py-2 rounded-lg">Get Started Now</button>
+    </div>
+    <div class="grid md:grid-cols-[1.1fr_2fr] grid-cols-1  mt-16 gap-20">
+      <div class="flex flex-col gap-12">
+        <div class="flex gap-6 items-center">
+          <div class="w-16 h-16 rounded-full bg-blue-800 flex items-center justify-center  shrink-0 ">
+            <span class="font-bold text-2xl text-white pb-1">1</span>
+          </div>
+          <div>
+            <p class="text-white font-medium text-xl">First Working Process</p>
+            <p class="text-[#A0B3E9]">Blessing it ladyship on sensible judgment settling outweigh.</p>
+          </div>
+        </div>
+
+        <div class=" flex gap-6 items-center">
+          <div class="w-16 h-16 rounded-full bg-blue-800 text-center flex items-center justify-center shrink-0" >
+            <span class="font-bold text-2xl text-white pb-1">2</span>
+          </div>
+          <div>
+            <p class="text-white font-medium text-xl">Dedicated Team</p>
+            <p class="text-[#A0B3E9]">Warmly little before cousin sussex entire men set.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-6 items-center">
+          <div class="w-16 h-16 rounded-full bg-blue-800 flex items-center justify-center shrink-0">
+            <span class="font-bold text-2xl text-white pb-1">3</span></div>
+          <div>
+            <p class="text-white font-medium text-xl">24/7 Hours Support</p>
+            <p class="text-[#A0B3E9]">And excellence partiality estimating terminated day everything.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="/public/images/sect-10-img.png" alt="">
+      </div>
+    </div>
+
+  </div>
+ </section>
+
+
+ <!-- section-11 -->
+
+ <section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 lg:px-20">
+    <h3 class="text-3xl font-bold text-center">Businesses all over the world trust <br> Buffer to build their brand</h3>
+    <div class="grid grid-cols-2 gap-8 md:gap-0 md:grid-cols-4 mt-12">
+      <div class="flex flex-col items-center gap-2">
+        <p class="text-3xl text-[#5956E9] font-bold">10 years</p>
+        <p class="text-[#808080]">In Business</p>
+      </div>
+      <div class="flex flex-col items-center gap-2">
+        <p class="text-3xl text-[#5956E9] font-bold">75,000+</p>
+        <p class="text-[#808080]">Customers</p>
+      </div>
+      <div class="flex flex-col items-center gap-2">
+        <p class="text-3xl text-[#5956E9] font-bold">100k+</p>
+        <p class="text-[#808080]">Monthly Blog Readers</p>
+      </div>
+      <div class="flex flex-col items-center gap-2">
+        <p class="text-3xl text-[#5956E9] font-bold">1.2m+</p>
+        <p class="text-[#808080]">Social Followers</p>
+      </div>
+    </div>
+  </div>
+ </section>
+
+ <!-- section-12 -->
+
+ <section class="py-16">
+  <div class=" max-w-7xl mx-auto px-4 lg:px-20 relative">
+    <img src="/public/images/bg-sec-12-img.png"
+         class="absolute inset-0 w-full min-h-full object-cover -z-10 rounded-3xl"
+         alt="">
+   
+    <div class="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-10 items-center">
+      <div class="text-white lg:mt-0 my-20 ">
+        <h3 class="text-3xl font-bold">Subscribe our Newsletter.</h3>
+        <p class="py-2">Felix can help bring your dream website to life with ease.</p>
+        <div class="bg-white inline-flex pl-6 pr-2 py-2 rounded-4xl shadow-lg my-6">
+          <input type="text" placeholder="Enter your Email" class="border border-none outline-0 text-black placeholder:text-[#2F2F2F]">
+          <button class="px-6 py-2 rounded-4xl bg-[#2F2F2F]">Start</button>
+        </div>
+        <ul class="grid grid-cols-1 sm:grid-cols-3 pt-6  gap-4 lg:gap-6">
+          <li class="flex items-center gap-2 ">
+            <img src="/public/images/icon-se-12.svg" alt="">
+            <span>Free 7-day trial</span>
+          </li>
+          <li class="flex items-center gap-2 ">
+            <img src="/public/images/icon-se-12.svg" alt="">
+            <span>No credit card required</span>
+          </li>
+          <li class="flex items-center gap-2 ">
+            <img src="/public/images/icon-se-12.svg" alt="">
+            <span>Cancel anytime</span>
+          </li>
+        </ul>
+      </div>
+      <div class="hidden md:block">
+        <img src="/public/images/sect-12-img.png" alt="" class="w-full max-w-[350px] md:max-w-[450px] lg:max-w-[500px]">
+      </div>
+    </div>
+  </div>
+ </section>
+
+
+
+</body>
+</html>
+
+
+
+
