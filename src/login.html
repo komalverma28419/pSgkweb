@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>pSgKweb</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="script.js"defer></script>
+</head>
+<body>
+    <header class="w-full fixed top-0 z-50 bg-white backdrop-blur-md shadow-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-12 h-16">
+      
+      <!-- logo -->
+       <a href="./index.html"><img src="/public/images/logo.png" alt="" class="h-8"></a>
+       <!-- navLink -->
+       <nav id="mobileMenu" class="hidden lg:flex lg:pl-20 flex-col lg:flex-row gap-6 text-sm font-medium text-gray-700
+         absolute lg:static top-16 left-0 w-full lg:w-auto bg-white lg:bg-transparent
+         shadow lg:shadow-none p-5 lg:p-0">
+        <a href="#" class="text-black font-bold text-shadow">Dashboard</a>
+        <a href="#features-and-benefits" class="flex items-center gap-2">Features & Benefits 
+          <img src="/public/images/Vector.png" alt="" class="w-3"></a>
+        <a href="#templates" class="flex items-center gap-2">Templates 
+          <img src="/public/images/Vector.png" alt="" class="w-3"></a>
+        <a href="./blogs.html">Blogs</a>
+        <a href="./about.html">About us</a>
+       </nav>
+       <!-- button -->
+        <div class="flex items-center gap-3">
+          <button><img src="/public/images/Icon.jpg" alt="" class="w-5"></button>
+          <a href="" class="hidden sm:block text-sm cursor-pointer font-medium px-4 py-1.5 border border-gray-300 rounded-full hover:bg-gray-100 transition text-[#5956E9]">
+            Login
+          </a>
+          <button class="bg-red-500 text-white px-4 py-2 lg:px-6 lg:py-2.5 rounded-full text-sm font-semibold hover:bg-red-600 transition">
+           Try for Free
+          </button>
+           <button id="menuBtn" class="lg:hidden text-2xl ml-2"> <span>☰ </span></button>
+        </div>
+    </div>
+  </header>
+
+  <main class="pt-16">
+         <section class="py-16">
+        <div class="max-w-7xl mx-auto" >
+          <div class="relative bg-[url('/public/images/bg-contact-sec.svg')] text-white bg-cover bg-no-repeat rounded-2xl pt-6 pb-64">
+              <h1 class="text-3xl md:text-4xl font-bold text-center mt-16">Get in Touch</h1>
+              <p class="flex items-center justify-center text-white gap-10 text-sm md:text-base my-6">
+                  <span class="flex items-center gap-2">
+                      <img src="/public/images/Mail.svg" alt="">
+                      contact@technologycal
+                  </span>
+                  <span class="flex items-center gap-2">
+                      <img src="/public/images/phone.svg" alt="">
+                      (011) 6543 8974 210
+                  </span>
+              </p>        
+        </div>     
+      </div>
+    </section>
+    <!-- box -->
+    <div class="max-w-5xl mx-auto px-4 relative -mt-96 z-2 py-16">
+                <div class="max-w-5xl mx-auto bg-white backdrop-blur-xl text-black rounded-3xl p-6 md:p-10 shadow-[0_20px_60px_-10px_rgba(27,22,255,0.35),0_30px_80px_-10px_rgba(219,20,241,0.35)]">
+                  
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    <div class="flex flex-col gap-2">
+                      <label for="fullname" class="font-medium">Full Name *</label>
+                      <input type="text" placeholder="komal verma" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="email" class="font-medium">Your email *</label>
+                      <input type="email" placeholder="example@yourmail.com"  class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="company" class="font-medium">Company *</label>
+                      <input type="text" placeholder="your company name here" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+
+                   <div class="flex flex-col gap-2">
+                     <label for="subject" class="font-medium">Subject *</label>
+                     <input type="text" placeholder="How can we Help" class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                   </div>  
+                  </div>
+                  <div class="pt-6 mb-14 flex flex-col gap-2">
+                      <label for="message" class="font-medium">Message *</label>
+                       <textarea name="message" id="message" rows="5" placeholder="Hello there,I would like to talk about how to..." class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 "></textarea>
+                  </div>
+                  <a href="" class="bg-[#5236FF] text-white py-4 px-8 rounded-4xl">Send Message </a>
+                </div>
+    </div>
+  </main>
+</body>
+</html>
